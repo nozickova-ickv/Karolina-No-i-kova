@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jedovatá zahrada</title>
+<meta name="description" content="Zahrada jedovatých květin na strmém jižním svahu. Školení pro budoucí studenty botaniky a léčivé masti.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#1b1420}
+a{color:#e0a43a}a:hover{color:#f3c56c}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px;box-sizing:border-box}
+.card{background:#251c2b;border:1px solid #3a2e40;border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:6px}
+.card h3{margin:0;font-family:Fraunces,Georgia,serif;font-size:21px;font-weight:500;color:#f1ebe4}
+.lat{font-style:italic;color:#bdb1bf;font-size:14px}
+.card p{margin:4px 0 0;font-size:15px;color:#d6ccd6}
+.tag{align-self:flex-start;font-size:13px;font-weight:600;padding:3px 10px;border-radius:99px;background:#3d2440;color:#f0b8e2}
+.h2{font-family:Fraunces,Georgia,serif;font-weight:700;font-size:clamp(30px,4vw,44px);line-height:1.08;margin:0;color:#f1ebe4;text-wrap:balance}
+</style>
+<style>html{scroll-behavior:smooth}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}</style>
+</head>
+<body>
+<div style="font-family:'Work Sans',system-ui,sans-serif;font-size:17px;line-height:1.6;color:#e9e1ea;background:#1b1420;min-height:100vh">
+
+<nav style="border-bottom:1px solid #33283a">
+<div class="wrap" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 28px;padding-top:18px;padding-bottom:18px">
+<a href="#top" style="font-family:Fraunces,Georgia,serif;font-size:22px;font-weight:700;color:#f1ebe4;text-decoration:none">Jedovatá zahrada</a>
+<div style="display:flex;flex-wrap:wrap;gap:6px 24px;font-size:16px">
+<a href="#zahrada" style="color:#d6ccd6;text-decoration:none">Zahrada</a>
+<a href="#rostliny" style="color:#d6ccd6;text-decoration:none">Rostliny</a>
+<a href="#skoleni" style="color:#d6ccd6;text-decoration:none">Školení</a>
+<a href="#masti" style="color:#d6ccd6;text-decoration:none">Masti</a>
+<a href="#kontakt" style="color:#1b1420;background:#e0a43a;padding:6px 16px;border-radius:99px;text-decoration:none;font-weight:600">Kontakt</a>
+</div>
+</div>
+</nav>
+
+<header id="top" class="wrap" style="display:flex;flex-wrap:wrap;align-items:center;gap:40px;padding-top:64px;padding-bottom:72px">
+<div style="flex:1 1 420px;display:flex;flex-direction:column;gap:22px">
+<p style="margin:0;color:#e0a43a;font-weight:600;font-size:16px">Botanická zahrada na jižním svahu · [obec, kraj]</p>
+<h1 style="margin:0;font-family:Fraunces,Georgia,serif;font-weight:700;font-size:clamp(42px,6vw,72px);line-height:1.02;color:#f1ebe4;text-wrap:balance">Krásné, léčivé a&nbsp;smrtelně jedovaté</h1>
+<p style="margin:0;font-size:19px;color:#d6ccd6;max-width:34em">Na strmém slunném svahu pěstujeme výhradně jedovaté květiny. Ukazujeme je budoucím botanikům, učíme je bezpečně poznávat a z několika z nich vyrábíme masti k zevnímu použití.</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:6px">
+<a href="#skoleni" style="background:#c86fb4;color:#1b1420;font-weight:600;padding:13px 24px;border-radius:99px;text-decoration:none">Školení pro studenty</a>
+<a href="#masti" style="border:1px solid #6b5670;color:#f1ebe4;font-weight:600;padding:12px 24px;border-radius:99px;text-decoration:none">Naše masti</a>
+</div>
+</div>
+<div style="flex:1 1 420px">
+<svg viewBox="0 0 640 560" style="width:100%;height:auto;display:block;border-radius:20px" role="img" aria-label="Kvetoucí náprstník, oměj, durman a čemeřice v odpoledním slunci na jižním svahu">
+<defs>
+<radialGradient id="glow" cx="0.8" cy="0.15" r="0.9"><stop offset="0" stop-color="#f3c56c"/><stop offset=".25" stop-color="#b8653f"/><stop offset=".6" stop-color="#4a2a45"/><stop offset="1" stop-color="#1f1724"/></radialGradient>
+<linearGradient id="pink" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0a3dc"/><stop offset=".55" stop-color="#c86fb4"/><stop offset="1" stop-color="#8a3a80"/></linearGradient>
+<linearGradient id="white" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#cfd9bf"/><stop offset=".5" stop-color="#f6f1e6"/><stop offset="1" stop-color="#fffdf7"/></linearGradient>
+<linearGradient id="leaf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7aa660"/><stop offset="1" stop-color="#3f6434"/></linearGradient>
+<g id="bell"><path d="M0 0C10-7 30-5 40 5C47 12 45 25 36 27C25 29 11 21 3 10Z" fill="url(#pink)"/><path d="M3 10C14 4 28 5 38 12" fill="none" stroke="#f6c9ea" stroke-width="1.2" opacity=".7"/><ellipse cx="38" cy="16" rx="6" ry="11" transform="rotate(-25 38 16)" fill="#fbe3f3"/><g fill="#7a2a64"><circle cx="37" cy="12" r="1.5"/><circle cx="40" cy="17" r="1.5"/><circle cx="36" cy="20" r="1.3"/><circle cx="38" cy="23" r="1.1"/></g></g>
+<g id="helm"><path d="M0 0C-3-15 8-24 19-17C24-8 21 3 15 7L2 7Z" fill="#6468dc"/><path d="M4-4C6-14 13-17 18-13" fill="none" stroke="#a7aaf2" stroke-width="1.5"/><path d="M2 7L15 7L13 16L4 16Z" fill="#3d3fa6"/></g>
+</defs>
+<rect width="640" height="560" fill="url(#glow)"/>
+<g fill="#f6d79a" opacity=".5"><circle cx="420" cy="140" r="2"/><circle cx="470" cy="210" r="1.5"/><circle cx="380" cy="90" r="1.5"/><circle cx="560" cy="250" r="2"/><circle cx="330" cy="180" r="1.2"/></g>
+<path d="M0 360L640 470L640 560L0 560Z" fill="#2a1f2c"/>
+<g stroke="#5e4c55" stroke-width="2" opacity=".7"><path d="M0 395L640 500"/><path d="M0 440L640 535"/></g>
+<g opacity=".55" transform="translate(70 30) scale(.72)">
+<path d="M60 700C64 560 70 400 78 230" fill="none" stroke="#4f7a43" stroke-width="5"/>
+<use href="#bell" transform="translate(64 600) scale(1.4)"/><use href="#bell" transform="translate(66 545) scale(1.3)"/><use href="#bell" transform="translate(68 490) scale(1.2)"/><use href="#bell" transform="translate(70 440) scale(1.1)"/><use href="#bell" transform="translate(72 392) scale(1)"/><use href="#bell" transform="translate(74 350) scale(.85)"/><use href="#bell" transform="translate(76 312) scale(.7)"/><use href="#bell" transform="translate(77 278) scale(.55)"/>
+</g>
+<path d="M520 540C518 430 514 330 506 190" fill="none" stroke="#4f7a43" stroke-width="4"/>
+<use href="#helm" transform="translate(512 470) scale(1.5)"/><use href="#helm" transform="translate(492 430) scale(-1.4 1.4)"/><use href="#helm" transform="translate(512 390) scale(1.4)"/><use href="#helm" transform="translate(492 352) scale(-1.3 1.3)"/><use href="#helm" transform="translate(510 315) scale(1.2)"/><use href="#helm" transform="translate(494 282) scale(-1.1 1.1)"/><use href="#helm" transform="translate(508 250) scale(1)"/><use href="#helm" transform="translate(497 222) scale(-.85 .85)"/>
+<ellipse cx="505" cy="196" rx="5" ry="8" fill="#4a4cb8"/>
+<path d="M232 560C226 420 222 260 236 70" fill="none" stroke="#4f7a43" stroke-width="6"/>
+<use href="#bell" transform="translate(228 470) scale(1.9)"/><use href="#bell" transform="translate(226 440) scale(-1.7 1.7)"/><use href="#bell" transform="translate(227 405) scale(1.8)"/><use href="#bell" transform="translate(226 372) scale(-1.55 1.55)"/><use href="#bell" transform="translate(227 340) scale(1.6)"/><use href="#bell" transform="translate(227 308) scale(-1.35 1.35)"/><use href="#bell" transform="translate(228 278) scale(1.4)"/><use href="#bell" transform="translate(229 248) scale(-1.15 1.15)"/><use href="#bell" transform="translate(230 220) scale(1.15)"/><use href="#bell" transform="translate(231 194) scale(-.9 .9)"/><use href="#bell" transform="translate(232 170) scale(.9)"/><use href="#bell" transform="translate(233 148) scale(.7)"/><use href="#bell" transform="translate(234 128) scale(.55)"/>
+<g fill="#9cbf7c"><ellipse cx="238" cy="108" rx="4" ry="7"/><ellipse cx="233" cy="94" rx="3.5" ry="6"/><ellipse cx="237" cy="82" rx="3" ry="5"/><ellipse cx="236" cy="72" rx="2.5" ry="4"/></g>
+<g transform="translate(470 500) rotate(-38)">
+<path d="M0-7L-46-10L-46 10L0 7Z" fill="#6f9a5a"/><path d="M-46-10C-40-6-40 6-46 10" fill="none" stroke="#4f7a43" stroke-width="2"/>
+<path d="M-44-8C-70-10-92-18-112-44L-118-24L-132-12L-122 2L-132 16L-120 30L-112 46C-90 20-68 10-44 8Z" fill="url(#white)"/>
+<path d="M-60-4L-116-24M-60 0L-124 2M-60 4L-114 36" stroke="#d8d2bd" stroke-width="1.2" fill="none"/>
+</g>
+<g transform="translate(560 430)"><circle r="16" fill="#5f8a4f"/><g stroke="#3f6434" stroke-width="2.5" stroke-linecap="round"><path d="M0-16v-8M11-11l6-6M16 0h8M11 11l6 6M0 16v8M-11 11l-6 6M-16 0h-8M-11-11l-6-6"/></g></g>
+<path d="M232 552C180 500 110 488 40 512C100 540 170 552 232 552Z" fill="url(#leaf)"/><path d="M232 552C170 520 110 512 60 514" fill="none" stroke="#9cbf7c" stroke-width="1.5"/>
+<path d="M232 552C290 492 360 488 410 506C360 540 290 556 232 552Z" fill="url(#leaf)"/><path d="M232 552C290 516 350 506 395 508" fill="none" stroke="#9cbf7c" stroke-width="1.5"/>
+<path d="M520 560C560 500 610 486 640 492L640 560Z" fill="#4f7a43"/>
+<g transform="translate(96 470)">
+<g fill="#9b5a83"><ellipse cx="0" cy="-22" rx="15" ry="22"/><ellipse cx="0" cy="-22" rx="15" ry="22" transform="rotate(72)"/><ellipse cx="0" cy="-22" rx="15" ry="22" transform="rotate(144)"/><ellipse cx="0" cy="-22" rx="15" ry="22" transform="rotate(216)"/><ellipse cx="0" cy="-22" rx="15" ry="22" transform="rotate(288)"/></g>
+<circle r="13" fill="#d7e3a5"/><g fill="#e0a43a"><circle cx="-5" cy="-4" r="2.5"/><circle cx="5" cy="-4" r="2.5"/><circle cx="0" cy="5" r="2.5"/><circle cx="-6" cy="5" r="2"/><circle cx="6" cy="5" r="2"/></g>
+</g>
+</svg>
+</div>
+</header>
+
+<section id="zahrada" style="background:#241a29;border-top:1px solid #33283a;border-bottom:1px solid #33283a">
+<div class="wrap" style="display:flex;flex-wrap:wrap;gap:40px;padding-top:72px;padding-bottom:72px">
+<div style="flex:1 1 380px;display:flex;flex-direction:column;gap:18px">
+<h2 class="h2">Zahrada na strmém jižním svahu</h2>
+<p style="margin:0;color:#d6ccd6">Svah obrácený k jihu je nejteplejší a nejsušší místo v krajině. Prohřátá, rychle propustná půda vyhovuje rostlinám suchých stepních strání. Druhy, které potřebují vláhu a polostín, pěstujeme v dolní části svahu a v závětří teras.</p>
+<p style="margin:0;color:#d6ccd6">Svah je rozdělený do teras zpevněných suchými kamennými zídkami. Ty drží půdu, akumulují teplo a zároveň slouží jako bezpečné chodníčky pro návštěvníky.</p>
+</div>
+<div style="flex:1 1 380px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px">
+<div class="card"><span style="font-size:14px;color:#bdb1bf">Horní terasy</span><h3>Výslunná step</h3><p>Hlaváček, koniklec, blín, durman</p></div>
+<div class="card"><span style="font-size:14px;color:#bdb1bf">Střední terasy</span><h3>Kvetoucí trvalky</h3><p>Náprstník, čemeřice, ocún</p></div>
+<div class="card"><span style="font-size:14px;color:#bdb1bf">Dolní část</span><h3>Vlhčí a chladnější</h3><p>Oměj, kostival</p></div>
+<div class="card"><span style="font-size:14px;color:#bdb1bf">Rozloha</span><h3>[doplňte] m²</h3><p>[počet teras] teras, [počet] druhů</p></div>
+</div>
+</div>
+</section>
+
+<section id="rostliny" class="wrap" style="padding-top:80px;padding-bottom:80px;display:flex;flex-direction:column;gap:32px">
+<div style="display:flex;flex-direction:column;gap:12px;max-width:44em">
+<h2 class="h2">Co u nás roste</h2>
+<p style="margin:0;color:#d6ccd6">Výběr druhů, které studentům ukazujeme. U každého uvádíme hlavní účinné látky. Chráněné druhy pocházejí výhradně z legálních školkařských zdrojů.</p>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px">
+<div class="card"><span class="tag">Srdeční glykosidy</span><h3>Náprstník červený</h3><span class="lat">Digitalis purpurea</span><p>Jedovatá je celá rostlina. Klasická ukázka, jak blízko má lék k jedu.</p></div>
+<div class="card"><span class="tag">Akonitin</span><h3>Oměj šalamounek</h3><span class="lat">Aconitum napellus</span><p>Patří k nejjedovatějším rostlinám Evropy. Alkaloid proniká i kůží, proto jen v rukavicích.</p></div>
+<div class="card"><span class="tag">Tropanové alkaloidy</span><h3>Durman obecný</h3><span class="lat">Datura stramonium</span><p>Teplomilná letnička s ostnatými tobolkami. Nejvíc alkaloidů mají semena.</p></div>
+<div class="card"><span class="tag">Tropanové alkaloidy</span><h3>Blín černý</h3><span class="lat">Hyoscyamus niger</span><p>Rostlina suchých, výslunných míst. Na jižním svahu se jí daří.</p></div>
+<div class="card"><span class="tag">Srdeční glykosidy</span><h3>Hlaváček jarní</h3><span class="lat">Adonis vernalis</span><p>Zlatá ozdoba stepních strání, v ČR zvláště chráněný.</p></div>
+<div class="card"><span class="tag">Protoanemonin</span><h3>Koniklec</h3><span class="lat">Pulsatilla sp.</span><p>Jarní květ výslunných svahů. Čerstvá šťáva dráždí kůži i sliznice.</p></div>
+<div class="card"><span class="tag">Kolchicin</span><h3>Ocún jesenní</h3><span class="lat">Colchicum autumnale</span><p>Kvete na podzim bez listů. Listy se na jaře pletou s medvědím česnekem.</p></div>
+<div class="card"><span class="tag">Glykosidy, saponiny</span><h3>Čemeřice</h3><span class="lat">Helleborus sp.</span><p>Kvete v zimě a brzy zjara, jedovatá je celá rostlina.</p></div>
+<div class="card"><span class="tag" style="background:#2f3d2a;color:#bfe0a8">Pro masti</span><h3>Kostival lékařský</h3><span class="lat">Symphytum officinale</span><p>Obsahuje pyrrolizidinové alkaloidy, proto jen k zevnímu použití. Kořen je základem tradičních mastí.</p></div>
+<div class="card"><span class="tag" style="background:#2f3d2a;color:#bfe0a8">Pro masti</span><h3>Prha arnika</h3><span class="lat">Arnica montana</span><p>Při vnitřním užití jedovatá. Zevně se tradičně používá na modřiny a naražené svaly.</p></div>
+</div>
+</section>
+
+<section id="skoleni" style="background:#c86fb4;color:#1b1420">
+<div class="wrap" style="display:flex;flex-wrap:wrap;gap:40px;padding-top:80px;padding-bottom:80px">
+<div style="flex:1 1 360px;display:flex;flex-direction:column;gap:18px">
+<h2 style="margin:0;font-family:Fraunces,Georgia,serif;font-weight:700;font-size:clamp(30px,4vw,44px);line-height:1.08;text-wrap:balance">Školení pro budoucí studenty botaniky</h2>
+<p style="margin:0;font-size:18px">Praktický den v terénu pro uchazeče o studium botaniky, biologie, farmacie a zahradnictví. Naučíte se jedovaté rostliny poznávat podle znaků, pochopíte, co je v nich účinné, a zjistíte, jak s nimi bezpečně zacházet.</p>
+<div style="display:flex;flex-wrap:wrap;gap:10px;font-weight:600;font-size:15px">
+<span style="background:#1b1420;color:#f1ebe4;padding:6px 14px;border-radius:99px">Termíny: [doplňte]</span>
+<span style="background:#1b1420;color:#f1ebe4;padding:6px 14px;border-radius:99px">Skupina: max. [počet] osob</span>
+<span style="background:#1b1420;color:#f1ebe4;padding:6px 14px;border-radius:99px">Cena: [doplňte] Kč</span>
+</div>
+</div>
+<ol style="flex:1 1 420px;margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:12px">
+<li style="background:#e7a9d6;border-radius:14px;padding:16px 20px;display:flex;gap:18px"><strong style="font-family:Fraunces,Georgia,serif;font-size:20px;white-space:nowrap;min-width:4.2em">9:00</strong><span><strong>Bezpečnost na prvním místě.</strong> Pravidla, rukavice, co dělat při otravě.</span></li>
+<li style="background:#e7a9d6;border-radius:14px;padding:16px 20px;display:flex;gap:18px"><strong style="font-family:Fraunces,Georgia,serif;font-size:20px;white-space:nowrap;min-width:4.2em">9:45</strong><span><strong>Procházka po terasách.</strong> Určování druhů, morfologie, záměny s jedlými rostlinami.</span></li>
+<li style="background:#e7a9d6;border-radius:14px;padding:16px 20px;display:flex;gap:18px"><strong style="font-family:Fraunces,Georgia,serif;font-size:20px;white-space:nowrap;min-width:4.2em">11:30</strong><span><strong>Rostlina a stanoviště.</strong> Proč na jižním svahu roste právě tohle: půda, sucho, teplo.</span></li>
+<li style="background:#e7a9d6;border-radius:14px;padding:16px 20px;display:flex;gap:18px"><strong style="font-family:Fraunces,Georgia,serif;font-size:20px;white-space:nowrap;min-width:4.2em">13:00</strong><span><strong>Od jedu k léku.</strong> Účinné látky, historie farmakologie, chráněné druhy a zákon.</span></li>
+<li style="background:#e7a9d6;border-radius:14px;padding:16px 20px;display:flex;gap:18px"><strong style="font-family:Fraunces,Georgia,serif;font-size:20px;white-space:nowrap;min-width:4.2em">14:30</strong><span><strong>Herbář a závěrečný kvíz.</strong> Každý odchází s vlastní herbářovou položkou.</span></li>
+</ol>
+</div>
+</section>
+
+<section id="masti" class="wrap" style="padding-top:80px;padding-bottom:80px;display:flex;flex-wrap:wrap;gap:40px">
+<div style="flex:1 1 380px;display:flex;flex-direction:column;gap:18px">
+<h2 class="h2">Léčivé masti z naší zahrady</h2>
+<p style="margin:0;color:#d6ccd6">Z kořene kostivalu a z květů arniky vyrábíme v malých dávkách masti podle tradičních receptur. Rostliny sklízíme ručně na svahu, sušíme je ve stínu a zpracováváme ve vlastní dílně.</p>
+<p style="margin:0;color:#d6ccd6">Masti jsou určené <strong style="color:#f1ebe4">pouze k zevnímu použití</strong> na neporaněnou kůži. Nepoužívejte je na otevřené rány, v těhotenství a u malých dětí bez porady s lékařem.</p>
+<p style="margin:0;font-size:14px;color:#bdb1bf">[Doplňte informace o registraci / notifikaci výrobku a způsobu prodeje.]</p>
+</div>
+<div style="flex:1 1 380px;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;align-content:start">
+<div class="card" style="border-color:#4d6a3f"><h3>Kostivalová mast</h3><span class="lat">kořen kostivalu, včelí vosk, olej</span><p>Tradičně na klouby, šlachy a namožené svaly.</p><p style="color:#e0a43a;font-weight:600">[cena] Kč / [objem] ml</p></div>
+<div class="card" style="border-color:#4d6a3f"><h3>Arniková mast</h3><span class="lat">květ arniky, bambucké máslo, olej</span><p>Tradičně na modřiny a otoky po úderu.</p><p style="color:#e0a43a;font-weight:600">[cena] Kč / [objem] ml</p></div>
+<div class="card" style="grid-column:1/-1;background:#2f3d2a;border-color:#4d6a3f"><h3>Dílna výroby mastí</h3><p>Na školení si studenti vyzkouší, jak se z rostliny připravuje olejový výluh a mast, a odnesou si vlastní kelímek.</p></div>
+</div>
+</section>
+
+<section style="background:#241a29;border-top:1px solid #33283a">
+<div class="wrap" style="padding-top:64px;padding-bottom:64px;display:flex;flex-direction:column;gap:24px">
+<h2 class="h2">Návštěvní řád</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px">
+<div class="card"><h3>Nesahat, netrhat</h3><p>Rostlin se dotýkáte jen v rukavicích, které vám půjčíme, a jen s průvodcem.</p></div>
+<div class="card"><h3>Nic neochutnávat</h3><p>Ani lístek, ani semínko. Po prohlídce si umyjte ruce.</p></div>
+<div class="card"><h3>Pevná obuv</h3><p>Svah je strmý a kamenitý. Choďte jen po terasách a chodníčcích.</p></div>
+<div class="card"><h3>Děti pod dozorem</h3><p>Děti a zvířata jen v doprovodu dospělého a mimo záhony. Psi nesmí dovnitř.</p></div>
+</div>
+<p style="margin:0;color:#d6ccd6">Při podezření na otravu volejte <strong style="color:#f1ebe4">155</strong> nebo Toxikologické informační středisko <strong style="color:#f1ebe4;white-space:nowrap">224 919 293</strong>.</p>
+</div>
+</section>
+
+<footer id="kontakt" style="background:#e0a43a;color:#1b1420">
+<div class="wrap" style="padding-top:64px;padding-bottom:56px;display:flex;flex-wrap:wrap;gap:32px;justify-content:space-between">
+<div style="flex:1 1 320px;display:flex;flex-direction:column;gap:10px">
+<h2 style="margin:0;font-family:Fraunces,Georgia,serif;font-weight:700;font-size:clamp(30px,4vw,44px);line-height:1.08">Přijďte se podívat</h2>
+<p style="margin:0">Prohlídky a školení jen po předchozí domluvě.</p>
+</div>
+<div style="flex:1 1 320px;display:flex;flex-direction:column;gap:6px;font-size:17px">
+<span><strong>Adresa:</strong> [ulice, obec, PSČ]</span>
+<span><strong>Telefon:</strong> [doplňte]</span>
+<span><strong>E-mail:</strong> [doplňte]</span>
+<span><strong>Otevřeno:</strong> [sezóna, např. duben–říjen]</span>
+</div>
+</div>
+<div class="wrap" style="padding-bottom:28px;font-size:14px">© Jedovatá zahrada · [jméno provozovatele, IČO]</div>
+</footer>
+
+</div>
+</body>
+</html>
